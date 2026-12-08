@@ -1,0 +1,12 @@
+body { margin: 0; font-family: Arial, sans-serif; background: #fff; color: #222; }
+body.dark { background: #121212; color: #eee; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 12px 24px; border-bottom: 2px solid #e8590c; }
+section { padding: 12px 24px; }
+.tall { min-height: 500px; }
+#contact { min-height: 360px; }
+button { background: #e8590c; color: #fff; border: 0; border-radius: 6px; padding: 10px 16px; cursor: pointer; }
+input { display: block; width: 280px; padding: 8px; margin-top: 6px; }
+#message { min-height: 20px; }
+.error { color: #d00000; }
+.success { color: #1b7f3b; }
+#topBtn { position: fixed; right: 20px; bottom: 20px; display: none; }

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>My Portfolio</h1>
+    <button id="themeBtn" type="button">Dark Mode</button>
+  </header>
+  <main>
+    <section><h2>About Me</h2><p>I am learning web development with HTML, CSS and JavaScript.</p></section>
+    <section class="tall"><h2>Skills</h2><p>HTML, CSS, JavaScript</p></section>
+    <section class="tall"><h2>Projects</h2><p>This interactive portfolio page.</p></section>
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form id="contactForm" novalidate>
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="you@example.com">
+        <p id="message" aria-live="polite"></p>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+  <button id="topBtn" type="button">&#8593; Back to Top</button>
+  <script src="script.js"></script>
+</body>
+</html>
